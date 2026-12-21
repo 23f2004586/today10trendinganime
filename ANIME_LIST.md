@@ -1,14 +1,14 @@
 ### 📈 Top 10 Trending Anime
 
-*Last updated on: Mon Dec 21 11:29:57 IST 2026*
+*Last updated on: Tue Dec 22 02:41:27 IST 2026*
 
-1. [Black Clover Season 2](https://anilist.co/anime/195604) - Score: 88/100
-2. [Blue Box Season 2](https://anilist.co/anime/189123) - Score: 83/100
+1. [Hello, I am a Witch and my Crush Wants me to Make a Love Potion!](https://anilist.co/anime/207191) - Score: 77/100
+2. [So What's Wrong with Getting Reborn as a Goblin?](https://anilist.co/anime/209219) - Score: 64/100
 3. [The Apothecary Diaries Season 3](https://anilist.co/anime/195516) - Score: 84/100
-4. [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://anilist.co/anime/186541) - Score: 68/100
-5. [Full Clearing Another World under a Goddess with Zero Believers](https://anilist.co/anime/205896) - Score: 65/100
-6. [Aoashi Season 2](https://anilist.co/anime/191788) - Score: 82/100
-7. [Even the Student Council Has Its Holes!](https://anilist.co/anime/191656) - Score: 75/100
-8. [ONE PIECE](https://anilist.co/anime/21) - Score: 87/100
-9. [Overgeared](https://anilist.co/anime/212888) - Score: 80/100
-10. [Dragon Ball Super: Beerus](https://anilist.co/anime/206814) - Score: 80/100
+4. [Black Clover Season 2](https://anilist.co/anime/195604) - Score: 88/100
+5. [ONE PIECE](https://anilist.co/anime/21) - Score: 87/100
+6. [Overgeared](https://anilist.co/anime/212888) - Score: 80/100
+7. [Blue Box Season 2](https://anilist.co/anime/189123) - Score: 83/100
+8. [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://anilist.co/anime/186541) - Score: 68/100
+9. [Full Clearing Another World under a Goddess with Zero Believers](https://anilist.co/anime/205896) - Score: 65/100
+10. [PSYREN](https://anilist.co/anime/204011) - Score: 69/100
