@@ -4,16 +4,16 @@
 <!-- ANIME_LIST_START -->
 ### 📈 Top 10 Trending Anime
 
-*Last updated on: Tue Dec 22 02:41:27 IST 2026*
+*Last updated on: Tue Dec 22 12:24:09 IST 2026*
 
 1. [Hello, I am a Witch and my Crush Wants me to Make a Love Potion!](https://anilist.co/anime/207191) - Score: 77/100
 2. [So What's Wrong with Getting Reborn as a Goblin?](https://anilist.co/anime/209219) - Score: 64/100
 3. [The Apothecary Diaries Season 3](https://anilist.co/anime/195516) - Score: 84/100
-4. [Black Clover Season 2](https://anilist.co/anime/195604) - Score: 88/100
-5. [ONE PIECE](https://anilist.co/anime/21) - Score: 87/100
+4. [ONE PIECE](https://anilist.co/anime/21) - Score: 87/100
+5. [Black Clover Season 2](https://anilist.co/anime/195604) - Score: 88/100
 6. [Overgeared](https://anilist.co/anime/212888) - Score: 80/100
-7. [Blue Box Season 2](https://anilist.co/anime/189123) - Score: 83/100
-8. [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://anilist.co/anime/186541) - Score: 68/100
+7. [Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!](https://anilist.co/anime/186541) - Score: 68/100
+8. [Blue Box Season 2](https://anilist.co/anime/189123) - Score: 83/100
 9. [Full Clearing Another World under a Goddess with Zero Believers](https://anilist.co/anime/205896) - Score: 65/100
 10. [PSYREN](https://anilist.co/anime/204011) - Score: 69/100
 
